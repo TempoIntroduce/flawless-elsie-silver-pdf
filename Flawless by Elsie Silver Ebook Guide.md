@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/GI2IxsUP7ZQpTPYdF">
+  <a href="https://share.google/4mctHCDSEsDnhUIwB">
     <img src="https://img.shields.io/badge/📚%20OPEN%20THE%20READING%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F48FB1" alt="Open the Reading Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most romance companions stop at a summary. **This guide goes deeper** — Rhett 
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/GI2IxsUP7ZQpTPYdF">
+  <a href="https://share.google/4mctHCDSEsDnhUIwB">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F48FB1" alt="Start the Guide" />
   </a>
 </div>
@@ -177,7 +177,7 @@ Bring the prompts to your book club.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/GI2IxsUP7ZQpTPYdF">
+  <a href="https://share.google/4mctHCDSEsDnhUIwB">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F48FB1" alt="Open the Guide" />
   </a>
 </div>
